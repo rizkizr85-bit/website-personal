@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatika Kelas XI 2025 - Interactive Learning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        .slide-in {
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(-100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .sliding-text {
+            display: inline-block;
+            animation: slideLeftRight 4s ease-in-out infinite;
+        }
+        
+        @keyframes slideLeftRight {
+            0%, 100% { transform: translateX(-20px); }
+            50% { transform: translateX(20px); }
+        }
+        
+        .blinking-text {
+            animation: blink 1.5s ease-in-out infinite;
+        }
+        
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0.3; }
+        }
+        
+        .interactive-element {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .interactive-element:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 fade-in">🖥️ <span class="sliding-text">Informatika Kelas XI Tahun 2025 Semester 1</span></h1>
+                <p class="text-xl md:text-2xl opacity-90 fade-in">Jelajahi Dunia Teknologi Informasi</p>
+                <div class="mt-6">
+                    <button onclick="scrollToContent()" class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105">
+                        Mulai Belajar 🚀
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center space-x-8 py-4">
+                <button onclick="showSection('pengantar')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 bg-purple-100 text-purple-600">Pengantar</button>
+                <button onclick="showSection('sistem')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-purple-100 hover:text-purple-600">Sistem Komputasi</button>
+                <button onclick="showSection('ipos')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-purple-100 hover:text-purple-600">Model IPOS</button>
+                <button onclick="showSection('html')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-purple-100 hover:text-purple-600">HTML Basic</button>
+                <button onclick="showSection('jaringan')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-purple-100 hover:text-purple-600">Jaringan LAN</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12" id="main-content">
+        
+        <!-- Section 1: Pengantar Informatika -->
+        <section id="pengantar" class="section-content">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">🌟 Pengantar Informatika</h2>
+                <p class="text-xl text-gray-600">Memahami Dasar-dasar Ilmu Informatika</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover">
+                    <div class="text-center mb-6">
+                        <div class="w-24 h-24 mx-auto mb-4 bg-blue-100 rounded-full flex items-center justify-center">
+                            <svg class="w-12 h-12 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Definisi Informatika</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Informatika adalah ilmu yang mempelajari struktur, sifat, dan interaksi sistem informasi, 
+                            termasuk proses komputasi dan pengolahan data untuk memecahkan masalah dunia nyata.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover">
+                    <div class="text-center mb-6">
+                        <div class="w-24 h-24 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
+                            <svg class="w-12 h-12 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Pentingnya Informatika</h3>
+                        <div class="text-left">
+                            <div class="flex items-center mb-2">
+                                <span class="w-2 h-2 bg-green-500 rounded-full mr-3"></span>
+                                <span class="text-gray-600">Efisiensi kerja yang lebih tinggi</span>
+                            </div>
+                            <div class="flex items-center mb-2">
+                                <span class="w-2 h-2 bg-green-500 rounded-full mr-3"></span>
+                                <span class="text-gray-600">Komunikasi lebih cepat dan mudah</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="w-2 h-2 bg-green-500 rounded-full mr-3"></span>
+                                <span class="text-gray-600">Analisis data yang akurat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl p-8 text-white">
+                <h3 class="text-2xl font-bold mb-6 text-center">🔥 Relevansi Informatika di Era Digital</h3>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                    <div class="text-center interactive-element" onclick="showRelevanceDetail('ewallet')">
+                        <div class="w-16 h-16 mx-auto mb-2 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">💳</span>
+                        </div>
+                        <p class="font-medium">E-Wallet</p>
+                    </div>
+                    <div class="text-center interactive-element" onclick="showRelevanceDetail('sosmed')">
+                        <div class="w-16 h-16 mx-auto mb-2 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">📱</span>
+                        </div>
+                        <p class="font-medium">Media Sosial</p>
+                    </div>
+                    <div class="text-center interactive-element" onclick="showRelevanceDetail('cloud')">
+                        <div class="w-16 h-16 mx-auto mb-2 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">☁️</span>
+                        </div>
+                        <p class="font-medium">Cloud Computing</p>
+                    </div>
+                    <div class="text-center interactive-element" onclick="showRelevanceDetail('ai')">
+                        <div class="w-16 h-16 mx-auto mb-2 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🤖</span>
+                        </div>
+                        <p class="font-medium">AI</p>
+                    </div>
+                    <div class="text-center interactive-element" onclick="showRelevanceDetail('elearning')">
+                        <div class="w-16 h-16 mx-auto mb-2 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🎓</span>
+                        </div>
+                        <p class="font-medium">E-Learning</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Sistem Komputasi -->
+        <section id="sistem" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">⚙️ Sistem Komputasi</h2>
+                <p class="text-xl text-gray-600">Memahami Komponen-komponen Sistem Komputer</p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-8 shadow-lg mb-8">
+                <h3 class="text-2xl font-bold text-center mb-6">Definisi Sistem Komputasi</h3>
+                <p class="text-lg text-gray-600 text-center mb-8">
+                    Gabungan dari hardware, software, data, dan user yang bekerja sama untuk memproses, 
+                    menyimpan, dan mengirimkan informasi secara efektif.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover interactive-element" onclick="showComponentDetail('hardware')">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-blue-100 rounded-full flex items-center justify-center">
+                            <span class="text-3xl">🖥️</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Hardware</h4>
+                        <p class="text-gray-600 text-sm">CPU, RAM, Storage, I/O Device</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover interactive-element" onclick="showComponentDetail('software')">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
+                            <span class="text-3xl">💿</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Software</h4>
+                        <p class="text-gray-600 text-sm">Sistem Operasi, Aplikasi</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover interactive-element" onclick="showComponentDetail('data')">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-yellow-100 rounded-full flex items-center justify-center">
+                            <span class="text-3xl">📊</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Data</h4>
+                        <p class="text-gray-600 text-sm">Informasi yang diproses</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover interactive-element" onclick="showComponentDetail('user')">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-purple-100 rounded-full flex items-center justify-center">
+                            <span class="text-3xl">👤</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">User</h4>
+                        <p class="text-gray-600 text-sm">Pengguna sistem</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Model IPOS -->
+        <section id="ipos" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">🔄 Model IPOS + Feedback</h2>
+                <p class="text-xl text-gray-600">Memahami Alur Pemrosesan Informasi</p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-8 shadow-lg mb-8">
+                <div class="flex flex-wrap justify-center items-center gap-4 mb-8">
+                    <div class="bg-blue-500 text-white px-6 py-4 rounded-lg font-bold text-lg">INPUT</div>
+                    <div class="text-2xl">→</div>
+                    <div class="bg-green-500 text-white px-6 py-4 rounded-lg font-bold text-lg">PROCESS</div>
+                    <div class="text-2xl">→</div>
+                    <div class="bg-orange-500 text-white px-6 py-4 rounded-lg font-bold text-lg">OUTPUT</div>
+                    <div class="text-2xl">→</div>
+                    <div class="bg-purple-500 text-white px-6 py-4 rounded-lg font-bold text-lg">STORAGE</div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-red-500 text-white px-6 py-4 rounded-lg font-bold text-lg inline-block">FEEDBACK</div>
+                    <p class="text-gray-600 mt-4">Feedback memberikan informasi kembali untuk perbaikan sistem</p>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl p-8 text-white">
+                <h3 class="text-2xl font-bold mb-6 text-center">🛒 Contoh: Sistem E-Commerce</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">📝</span>
+                        </div>
+                        <h4 class="font-bold mb-2">INPUT</h4>
+                        <p class="text-sm">Data pembelian dari customer</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">⚙️</span>
+                        </div>
+                        <h4 class="font-bold mb-2">PROCESS</h4>
+                        <p class="text-sm">Perhitungan harga & stok</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🧾</span>
+                        </div>
+                        <h4 class="font-bold mb-2">OUTPUT</h4>
+                        <p class="text-sm">Nota pembelian</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">💾</span>
+                        </div>
+                        <h4 class="font-bold mb-2">STORAGE</h4>
+                        <p class="text-sm">Database transaksi</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">💡</span>
+                        </div>
+                        <h4 class="font-bold mb-2">FEEDBACK</h4>
+                        <p class="text-sm">Rekomendasi produk</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: HTML Basic -->
+        <section id="html" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">🌐 HTML Basic</h2>
+                <p class="text-xl text-gray-600">Memahami Bahasa Markup untuk Web</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-center">📝 Apa itu HTML?</h3>
+                    <p class="text-gray-600 mb-4">
+                        HTML (HyperText Markup Language) adalah bahasa markup untuk membuat struktur halaman web, 
+                        bukan bahasa pemrograman.
+                    </p>
+                    <div class="bg-yellow-100 p-4 rounded-lg">
+                        <h4 class="font-bold text-yellow-800 mb-2">💡 Analogi Surat</h4>
+                        <p class="text-yellow-700 text-sm">
+                            HTML seperti surat: <br>
+                            • &lt;head&gt; = Alamat surat <br>
+                            • &lt;body&gt; = Isi surat
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-center">🏗️ Struktur HTML</h3>
+                    <div class="bg-gray-100 p-4 rounded-lg font-mono text-sm">
+                        <div class="text-blue-600">&lt;!DOCTYPE html&gt;</div>
+                        <div class="text-green-600">&lt;html&gt;</div>
+                        <div class="ml-4 text-purple-600">&lt;head&gt;</div>
+                        <div class="ml-8 text-gray-600">/* Metadata */</div>
+                        <div class="ml-4 text-purple-600">&lt;/head&gt;</div>
+                        <div class="ml-4 text-orange-600">&lt;body&gt;</div>
+                        <div class="ml-8 text-gray-600">/* Konten */</div>
+                        <div class="ml-4 text-orange-600">&lt;/body&gt;</div>
+                        <div class="text-green-600">&lt;/html&gt;</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-green-500 to-blue-500 rounded-2xl p-8 text-white mb-8">
+                <h3 class="text-2xl font-bold mb-6 text-center">🎯 Elemen Penting HTML</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">📄</span>
+                        </div>
+                        <h4 class="font-bold">DOCTYPE</h4>
+                        <p class="text-sm">Deklarasi tipe dokumen</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🌐</span>
+                        </div>
+                        <h4 class="font-bold">HTML</h4>
+                        <p class="text-sm">Root element</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🧠</span>
+                        </div>
+                        <h4 class="font-bold">HEAD</h4>
+                        <p class="text-sm">Metadata halaman</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">📝</span>
+                        </div>
+                        <h4 class="font-bold">BODY</h4>
+                        <p class="text-sm">Konten halaman</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <h3 class="text-2xl font-bold mb-6 text-center">💻 Contoh HTML Interaktif</h3>
+                <p class="text-gray-600 mb-6 text-center">Klik tombol di bawah untuk melihat contoh HTML yang dapat dijalankan!</p>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="text-center">
+                        <button onclick="showHTMLExample('basic')" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 mb-4">
+                            📝 Contoh HTML Dasar
+                        </button>
+                        <p class="text-sm text-gray-600">Struktur HTML sederhana seperti surat</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button onclick="showHTMLExample('styled')" class="bg-purple-500 hover:bg-purple-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 mb-4">
+                            🎨 Contoh HTML + CSS
+                        </button>
+                        <p class="text-sm text-gray-600">HTML dengan styling yang menarik</p>
+                    </div>
+                </div>
+
+                <!-- HTML Preview Area -->
+                <div id="html-preview" class="hidden mt-8">
+                    <div class="flex justify-between items-center mb-4">
+                        <h4 class="text-xl font-bold">Preview HTML:</h4>
+                        <button onclick="hideHTMLExample()" class="text-red-500 hover:text-red-700 font-bold">✕ Tutup</button>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <!-- Code Display -->
+                        <div>
+                            <h5 class="font-bold mb-2 text-gray-700">📄 Kode HTML:</h5>
+                            <div class="bg-gray-900 text-green-400 p-4 rounded-lg text-sm font-mono overflow-x-auto max-h-96 overflow-y-auto">
+                                <pre id="html-code"></pre>
+                            </div>
+                        </div>
+                        
+                        <!-- Live Preview -->
+                        <div>
+                            <h5 class="font-bold mb-2 text-gray-700">👁️ Hasil Tampilan:</h5>
+                            <div class="border-2 border-gray-300 rounded-lg p-4 bg-white max-h-96 overflow-y-auto">
+                                <iframe id="html-result" class="w-full h-80 border-0"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Jaringan LAN -->
+        <section id="jaringan" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">🌐 Jaringan Komputer (LAN)</h2>
+                <p class="text-xl text-gray-600">Memahami Local Area Network</p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-8 shadow-lg mb-8">
+                <h3 class="text-2xl font-bold text-center mb-6">📡 Definisi LAN</h3>
+                <p class="text-lg text-gray-600 text-center">
+                    LAN (Local Area Network) adalah jaringan komputer yang menghubungkan perangkat 
+                    dalam area terbatas seperti sekolah, rumah, atau kantor.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-blue-100 rounded-full flex items-center justify-center">
+                            <span class="text-3xl">💻</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">PC/Laptop</h4>
+                        <p class="text-gray-600 text-sm">Perangkat endpoint dalam jaringan</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
+                            <span class="text-3xl">🔌</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Switch/Hub</h4>
+                        <p class="text-gray-600 text-sm">Perangkat penghubung jaringan</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-yellow-100 rounded-full flex items-center justify-center">
+                            <span class="text-3xl">🔗</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Kabel UTP RJ45</h4>
+                        <p class="text-gray-600 text-sm">Media transmisi data</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive LAN Animation -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg mb-8">
+                <h3 class="text-2xl font-bold mb-6 text-center">🎯 Simulasi Jaringan LAN Interaktif</h3>
+                <p class="text-gray-600 text-center mb-6">Klik tombol di bawah untuk melihat bagaimana data mengalir dalam jaringan LAN!</p>
+                
+                <!-- Network Animation Container -->
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-100 rounded-xl p-8 mb-6">
+                    <div class="relative">
+                        <!-- PC 1 -->
+                        <div class="absolute left-8 top-8" id="pc1">
+                            <div class="bg-blue-500 text-white p-4 rounded-lg shadow-lg text-center transform transition-all duration-500">
+                                <div class="text-3xl mb-2">💻</div>
+                                <div class="font-bold text-sm">PC Andi</div>
+                                <input type="text" id="ip1" value="192.168.1.10" class="text-xs bg-blue-600 text-white text-center border-0 rounded px-1 w-24" onchange="updateIP(1, this.value)">
+                            </div>
+                        </div>
+
+                        <!-- PC 2 -->
+                        <div class="absolute right-8 top-8" id="pc2">
+                            <div class="bg-green-500 text-white p-4 rounded-lg shadow-lg text-center transform transition-all duration-500">
+                                <div class="text-3xl mb-2">💻</div>
+                                <div class="font-bold text-sm">PC Budi</div>
+                                <input type="text" id="ip2" value="192.168.1.11" class="text-xs bg-green-600 text-white text-center border-0 rounded px-1 w-24" onchange="updateIP(2, this.value)">
+                            </div>
+                        </div>
+
+                        <!-- Switch/Hub -->
+                        <div class="absolute left-1/2 top-20 transform -translate-x-1/2" id="switch">
+                            <div class="bg-gray-800 text-white p-2 rounded-lg shadow-lg text-center transform transition-all duration-500" style="width: 120px;">
+                                <!-- Switch Body -->
+                                <div class="bg-gray-700 rounded-t-lg p-1 mb-1">
+                                    <div class="text-xs font-bold text-green-400 mb-1" style="font-size: 8px;">CISCO SG250-24</div>
+                                    <div class="flex justify-center space-x-1 mb-1">
+                                        <!-- Status LEDs -->
+                                        <div class="w-1 h-1 bg-green-400 rounded-full animate-pulse"></div>
+                                        <div class="w-1 h-1 bg-blue-400 rounded-full"></div>
+                                        <div class="w-1 h-1 bg-orange-400 rounded-full"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Port Grid -->
+                                <div class="bg-black rounded p-1">
+                                    <!-- Row 1: Ports 1-12 -->
+                                    <div class="grid grid-cols-12 gap-0.5 mb-0.5">
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-green-500 rounded-sm border border-gray-500 animate-pulse" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-green-500 rounded-sm border border-gray-500 animate-pulse" style="width: 4px; height: 8px;"></div>
+                                    </div>
+                                    
+                                    <!-- Row 2: Ports 13-24 -->
+                                    <div class="grid grid-cols-12 gap-0.5">
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                        <div class="w-1 h-2 bg-gray-600 rounded-sm border border-gray-500" style="width: 4px; height: 8px;"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-xs font-bold mt-1" style="font-size: 8px;">24-Port Switch</div>
+                            </div>
+                        </div>
+
+                        <!-- Cables -->
+                        <svg class="absolute inset-0 w-full h-full pointer-events-none" style="height: 200px;">
+                            <!-- Cable PC1 to Switch -->
+                            <line id="cable1" x1="140" y1="60" x2="50%" y2="80" stroke="#4F46E5" stroke-width="4" stroke-dasharray="10,5" class="opacity-70"/>
+                            
+                            <!-- Cable PC2 to Switch -->
+                            <line id="cable2" x1="calc(100% - 140px)" y1="60" x2="50%" y2="80" stroke="#4F46E5" stroke-width="4" stroke-dasharray="10,5" class="opacity-70"/>
+                            
+                            <!-- Data packets -->
+                            <circle id="packet1" r="8" fill="#FF6B6B" class="opacity-0">
+                                <animate id="packet1-anim" attributeName="opacity" values="0;1;1;0" dur="2s" begin="indefinite"/>
+                            </circle>
+                            
+                            <circle id="packet2" r="8" fill="#4ECDC4" class="opacity-0">
+                                <animate id="packet2-anim" attributeName="opacity" values="0;1;1;0" dur="2s" begin="indefinite"/>
+                            </circle>
+                        </svg>
+
+                        <!-- RJ45 Connectors -->
+                        <div class="absolute" style="left: 120px; top: 45px;" id="rj45-1">
+                            <div class="bg-gray-700 text-white px-2 py-1 rounded text-xs font-bold">RJ45</div>
+                        </div>
+                        
+                        <div class="absolute" style="right: 120px; top: 45px;" id="rj45-2">
+                            <div class="bg-gray-700 text-white px-2 py-1 rounded text-xs font-bold">RJ45</div>
+                        </div>
+
+                        <!-- Status Display -->
+                        <div class="absolute bottom-2 left-1/2 transform -translate-x-1/2">
+                            <div id="status-display" class="bg-white bg-opacity-90 px-4 py-2 rounded-lg shadow-lg text-center">
+                                <div class="text-sm font-bold text-gray-700">Status: Siap untuk simulasi</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Control Buttons -->
+                <div class="relative mb-6">
+                    <!-- PC Control Buttons -->
+                    <div class="flex justify-between items-start mb-4">
+                        <!-- PC Andi Button -->
+                        <div class="text-center" style="margin-left: 20px;">
+                            <button onclick="sendData('pc1-to-pc2')" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-sm">
+                                📤 Andi → Budi
+                            </button>
+                        </div>
+                        
+                        <!-- PC Budi Button -->
+                        <div class="text-center" style="margin-right: 20px;">
+                            <button onclick="sendData('pc2-to-pc1')" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-sm">
+                                📤 Budi → Andi
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Center Control Buttons -->
+                    <div class="flex justify-center space-x-4 mb-4">
+                        <button onclick="sendData('broadcast')" class="bg-purple-500 hover:bg-purple-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
+                            📡 Broadcast
+                        </button>
+                        
+                        <button onclick="resetAnimation()" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
+                            🔄 Reset
+                        </button>
+                    </div>
+
+                    <!-- Ping Control Buttons -->
+                    <div class="flex justify-center space-x-4">
+                        <button onclick="pingCommand('pc1-to-pc2')" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
+                            🏓 Ping Andi → Budi
+                        </button>
+                        
+                        <button onclick="pingCommand('pc2-to-pc1')" class="bg-teal-500 hover:bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
+                            🏓 Ping Budi → Andi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CMD Terminal for Ping -->
+                <div id="ping-terminal" class="bg-black text-green-400 rounded-lg p-6 mb-6 font-mono text-sm hidden">
+                    <div class="flex justify-between items-center mb-4">
+                        <h4 class="font-bold text-green-400">💻 Command Prompt - Ping Test</h4>
+                        <button onclick="closePingTerminal()" class="text-red-400 hover:text-red-300 font-bold">✕ Tutup</button>
+                    </div>
+                    <div id="terminal-content" class="space-y-2 max-h-64 overflow-y-auto">
+                        <!-- Terminal output will be added here -->
+                    </div>
+                </div>
+
+                <!-- Information Panel -->
+                <div class="bg-gradient-to-r from-cyan-100 to-blue-100 rounded-lg p-6">
+                    <h4 class="font-bold text-gray-800 mb-4 text-center">📚 Komponen Jaringan LAN</h4>
+                    <div class="grid md:grid-cols-4 gap-4 text-sm">
+                        <div class="text-center">
+                            <div class="text-2xl mb-2">💻</div>
+                            <div class="font-bold text-blue-700">PC/Komputer</div>
+                            <div class="text-gray-600">Perangkat endpoint yang mengirim dan menerima data</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl mb-2">🔌</div>
+                            <div class="font-bold text-yellow-700">Switch/Hub</div>
+                            <div class="text-gray-600">Menghubungkan semua perangkat dalam jaringan</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl mb-2">🔗</div>
+                            <div class="font-bold text-purple-700">Kabel UTP</div>
+                            <div class="text-gray-600">Media transmisi data antar perangkat</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl mb-2">🔌</div>
+                            <div class="font-bold text-gray-700">RJ45</div>
+                            <div class="text-gray-600">Konektor untuk menghubungkan kabel ke perangkat</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Ping Command Guide -->
+                    <div class="mt-6 bg-white rounded-lg p-4">
+                        <h5 class="font-bold text-gray-800 mb-3 text-center">🏓 Perintah Ping di CMD</h5>
+                        <div class="grid md:grid-cols-2 gap-4 text-sm">
+                            <div class="bg-gray-100 p-3 rounded">
+                                <div class="font-bold text-gray-700 mb-2">Perintah Dasar:</div>
+                                <code class="text-blue-600">ping [alamat IP]</code>
+                                <div class="text-gray-600 mt-1">Contoh: ping 192.168.1.10</div>
+                            </div>
+                            <div class="bg-gray-100 p-3 rounded">
+                                <div class="font-bold text-gray-700 mb-2">Parameter Tambahan:</div>
+                                <code class="text-blue-600">ping -t [IP]</code>
+                                <div class="text-gray-600 mt-1">Ping terus menerus</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl p-8 text-white">
+                <h3 class="text-2xl font-bold mb-6 text-center">🔗 Topologi Jaringan</h3>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                    <div class="text-center interactive-element" onclick="showTopologyDetail('bus')">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🚌</span>
+                        </div>
+                        <h4 class="font-bold">Bus</h4>
+                        <p class="text-sm">Linear</p>
+                    </div>
+                    <div class="text-center interactive-element" onclick="showTopologyDetail('star')">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">⭐</span>
+                        </div>
+                        <h4 class="font-bold">Star</h4>
+                        <p class="text-sm">Terpusat</p>
+                    </div>
+                    <div class="text-center interactive-element" onclick="showTopologyDetail('ring')">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">💍</span>
+                        </div>
+                        <h4 class="font-bold">Ring</h4>
+                        <p class="text-sm">Melingkar</p>
+                    </div>
+                    <div class="text-center interactive-element" onclick="showTopologyDetail('mesh')">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🕸️</span>
+                        </div>
+                        <h4 class="font-bold">Mesh</h4>
+                        <p class="text-sm">Jaring</p>
+                    </div>
+                    <div class="text-center interactive-element" onclick="showTopologyDetail('hybrid')">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🔀</span>
+                        </div>
+                        <h4 class="font-bold">Hybrid</h4>
+                        <p class="text-sm">Campuran</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for detailed information -->
+    <div id="modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl p-8 max-w-2xl w-full max-h-96 overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h3 id="modal-title" class="text-2xl font-bold"></h3>
+                <button onclick="closeModal()" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-16">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-lg mb-4 blinking-text">🎓 Informatika Kelas XI SMAN 4 Tambun Selatan - Interactive Learning Platform</p>
+            <p class="text-gray-400">Belajar teknologi informasi dengan cara yang menyenangkan!</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation functionality
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section-content');
+            sections.forEach(section => section.classList.add('hidden'));
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.remove('hidden');
+            
+            // Update navigation buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('bg-purple-100', 'text-purple-600');
+                btn.classList.add('hover:bg-purple-100', 'hover:text-purple-600');
+            });
+            
+            event.target.classList.add('bg-purple-100', 'text-purple-600');
+            event.target.classList.remove('hover:bg-purple-100', 'hover:text-purple-600');
+        }
+
+        function scrollToContent() {
+            document.getElementById('main-content').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Modal functionality
+        function closeModal() {
+            document.getElementById('modal').classList.add('hidden');
+        }
+
+        function showModal(title, content) {
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-content').innerHTML = content;
+            document.getElementById('modal').classList.remove('hidden');
+        }
+
+        // Relevance details
+        function showRelevanceDetail(type) {
+            const details = {
+                'ewallet': {
+                    title: '💳 E-Wallet',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">E-Wallet menggunakan teknologi informatika untuk:</p>
+                            <ul class="list-disc list-inside space-y-2 text-gray-600">
+                                <li>Enkripsi data transaksi untuk keamanan</li>
+                                <li>Database untuk menyimpan saldo dan riwayat</li>
+                                <li>API untuk integrasi dengan bank</li>
+                                <li>Interface mobile yang user-friendly</li>
+                            </ul>
+                            <div class="bg-blue-100 p-4 rounded-lg">
+                                <p class="text-blue-800 font-medium">Contoh: GoPay, OVO, DANA, ShopeePay</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'sosmed': {
+                    title: '📱 Media Sosial',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">Media sosial menerapkan konsep informatika melalui:</p>
+                            <ul class="list-disc list-inside space-y-2 text-gray-600">
+                                <li>Algoritma untuk timeline dan rekomendasi</li>
+                                <li>Big data untuk analisis perilaku user</li>
+                                <li>Cloud computing untuk skalabilitas</li>
+                                <li>Machine learning untuk content filtering</li>
+                            </ul>
+                            <div class="bg-pink-100 p-4 rounded-lg">
+                                <p class="text-pink-800 font-medium">Contoh: Instagram, TikTok, Twitter, Facebook</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'cloud': {
+                    title: '☁️ Cloud Computing',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">Cloud computing memberikan layanan:</p>
+                            <ul class="list-disc list-inside space-y-2 text-gray-600">
+                                <li>Storage online yang dapat diakses kapan saja</li>
+                                <li>Computing power sesuai kebutuhan</li>
+                                <li>Software as a Service (SaaS)</li>
+                                <li>Backup otomatis dan disaster recovery</li>
+                            </ul>
+                            <div class="bg-blue-100 p-4 rounded-lg">
+                                <p class="text-blue-800 font-medium">Contoh: Google Drive, AWS, Microsoft Azure</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'ai': {
+                    title: '🤖 Artificial Intelligence',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">AI menggunakan informatika untuk:</p>
+                            <ul class="list-disc list-inside space-y-2 text-gray-600">
+                                <li>Machine learning untuk pattern recognition</li>
+                                <li>Natural language processing</li>
+                                <li>Computer vision untuk image recognition</li>
+                                <li>Deep learning untuk decision making</li>
+                            </ul>
+                            <div class="bg-purple-100 p-4 rounded-lg">
+                                <p class="text-purple-800 font-medium">Contoh: ChatGPT, Siri, Google Assistant, Tesla Autopilot</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'elearning': {
+                    title: '🎓 E-Learning',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">E-Learning memanfaatkan teknologi untuk:</p>
+                            <ul class="list-disc list-inside space-y-2 text-gray-600">
+                                <li>Platform pembelajaran online interaktif</li>
+                                <li>Video streaming untuk materi pembelajaran</li>
+                                <li>Assessment dan quiz otomatis</li>
+                                <li>Progress tracking dan analytics</li>
+                            </ul>
+                            <div class="bg-green-100 p-4 rounded-lg">
+                                <p class="text-green-800 font-medium">Contoh: Google Classroom, Zoom, Coursera, Khan Academy</p>
+                            </div>
+                        </div>
+                    `
+                }
+            };
+            
+            showModal(details[type].title, details[type].content);
+        }
+
+        // Component details
+        function showComponentDetail(type) {
+            const details = {
+                'hardware': {
+                    title: '🖥️ Hardware',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">Komponen fisik sistem komputer:</p>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-blue-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-blue-800 mb-2">🧠 CPU</h4>
+                                    <p class="text-blue-700 text-sm">Central Processing Unit - otak komputer yang memproses instruksi</p>
+                                </div>
+                                <div class="bg-green-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-green-800 mb-2">💾 RAM</h4>
+                                    <p class="text-green-700 text-sm">Random Access Memory - memori sementara untuk data yang sedang diproses</p>
+                                </div>
+                                <div class="bg-yellow-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-yellow-800 mb-2">💿 Storage</h4>
+                                    <p class="text-yellow-700 text-sm">HDD/SSD - penyimpanan permanen untuk data dan program</p>
+                                </div>
+                                <div class="bg-purple-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-purple-800 mb-2">🔌 I/O Device</h4>
+                                    <p class="text-purple-700 text-sm">Keyboard, mouse, monitor - perangkat input dan output</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                'software': {
+                    title: '💿 Software',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">Program dan instruksi yang menjalankan hardware:</p>
+                            <div class="space-y-4">
+                                <div class="bg-blue-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-blue-800 mb-2">🖥️ Sistem Operasi</h4>
+                                    <p class="text-blue-700 text-sm">Windows, macOS, Linux - mengatur hardware dan menyediakan platform untuk aplikasi</p>
+                                </div>
+                                <div class="bg-green-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-green-800 mb-2">📱 Aplikasi</h4>
+                                    <p class="text-green-700 text-sm">Microsoft Office, Chrome, Photoshop - program untuk tugas spesifik</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                'data': {
+                    title: '📊 Data',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">Informasi yang diproses oleh sistem:</p>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-blue-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-blue-800 mb-2">📝 Input Data</h4>
+                                    <p class="text-blue-700 text-sm">Data mentah yang dimasukkan ke sistem</p>
+                                </div>
+                                <div class="bg-green-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-green-800 mb-2">📈 Processed Data</h4>
+                                    <p class="text-green-700 text-sm">Data yang telah diolah menjadi informasi berguna</p>
+                                </div>
+                            </div>
+                            <div class="bg-yellow-100 p-4 rounded-lg">
+                                <p class="text-yellow-800 font-medium">Contoh: Teks, gambar, video, audio, database</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'user': {
+                    title: '👤 User',
+                    content: `
+                        <div class="space-y-4">
+                            <p class="text-gray-600">Manusia yang mengoperasikan sistem komputer:</p>
+                            <div class="space-y-4">
+                                <div class="bg-blue-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-blue-800 mb-2">👨‍💻 End User</h4>
+                                    <p class="text-blue-700 text-sm">Pengguna akhir yang menggunakan aplikasi untuk kebutuhan sehari-hari</p>
+                                </div>
+                                <div class="bg-green-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-green-800 mb-2">🔧 System Administrator</h4>
+                                    <p class="text-green-700 text-sm">Mengelola dan memelihara sistem komputer</p>
+                                </div>
+                                <div class="bg-purple-100 p-4 rounded-lg">
+                                    <h4 class="font-bold text-purple-800 mb-2">👨‍💼 Developer</h4>
+                                    <p class="text-purple-700 text-sm">Membuat dan mengembangkan software</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                }
+            };
+            
+            showModal(details[type].title, details[type].content);
+        }
+
+        // Topology details
+        function showTopologyDetail(type) {
+            const details = {
+                'bus': {
+                    title: '🚌 Topologi Bus',
+                    content: `
+                        <div class="space-y-4">
+                            <div class="bg-blue-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-blue-800 mb-2">Karakteristik:</h4>
+                                <ul class="list-disc list-inside text-blue-700 text-sm space-y-1">
+                                    <li>Semua perangkat terhubung ke satu kabel utama</li>
+                                    <li>Data dikirim ke semua perangkat</li>
+                                    <li>Mudah dipasang dan murah</li>
+                                </ul>
+                            </div>
+                            <div class="bg-red-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-red-800 mb-2">Kelemahan:</h4>
+                                <p class="text-red-700 text-sm">Jika kabel utama rusak, seluruh jaringan mati</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'star': {
+                    title: '⭐ Topologi Star',
+                    content: `
+                        <div class="space-y-4">
+                            <div class="bg-green-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-green-800 mb-2">Karakteristik:</h4>
+                                <ul class="list-disc list-inside text-green-700 text-sm space-y-1">
+                                    <li>Semua perangkat terhubung ke switch/hub pusat</li>
+                                    <li>Mudah troubleshooting</li>
+                                    <li>Jika satu perangkat rusak, yang lain tetap berfungsi</li>
+                                </ul>
+                            </div>
+                            <div class="bg-yellow-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-yellow-800 mb-2">Paling Populer:</h4>
+                                <p class="text-yellow-700 text-sm">Digunakan di sebagian besar jaringan LAN modern</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'ring': {
+                    title: '💍 Topologi Ring',
+                    content: `
+                        <div class="space-y-4">
+                            <div class="bg-purple-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-purple-800 mb-2">Karakteristik:</h4>
+                                <ul class="list-disc list-inside text-purple-700 text-sm space-y-1">
+                                    <li>Perangkat terhubung membentuk lingkaran</li>
+                                    <li>Data bergerak searah jarum jam</li>
+                                    <li>Setiap perangkat meneruskan data</li>
+                                </ul>
+                            </div>
+                            <div class="bg-orange-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-orange-800 mb-2">Kegunaan:</h4>
+                                <p class="text-orange-700 text-sm">Cocok untuk jaringan dengan traffic tinggi dan konsisten</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'mesh': {
+                    title: '🕸️ Topologi Mesh',
+                    content: `
+                        <div class="space-y-4">
+                            <div class="bg-indigo-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-indigo-800 mb-2">Karakteristik:</h4>
+                                <ul class="list-disc list-inside text-indigo-700 text-sm space-y-1">
+                                    <li>Setiap perangkat terhubung ke semua perangkat lain</li>
+                                    <li>Redundansi tinggi</li>
+                                    <li>Sangat reliable</li>
+                                </ul>
+                            </div>
+                            <div class="bg-red-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-red-800 mb-2">Kekurangan:</h4>
+                                <p class="text-red-700 text-sm">Mahal dan kompleks untuk dipasang</p>
+                            </div>
+                        </div>
+                    `
+                },
+                'hybrid': {
+                    title: '🔀 Topologi Hybrid',
+                    content: `
+                        <div class="space-y-4">
+                            <div class="bg-teal-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-teal-800 mb-2">Karakteristik:</h4>
+                                <ul class="list-disc list-inside text-teal-700 text-sm space-y-1">
+                                    <li>Kombinasi dari beberapa topologi</li>
+                                    <li>Fleksibel sesuai kebutuhan</li>
+                                    <li>Dapat mengoptimalkan performa</li>
+                                </ul>
+                            </div>
+                            <div class="bg-blue-100 p-4 rounded-lg">
+                                <h4 class="font-bold text-blue-800 mb-2">Contoh:</h4>
+                                <p class="text-blue-700 text-sm">Star-Bus, Star-Ring untuk jaringan besar</p>
+                            </div>
+                        </div>
+                    `
+                }
+            };
+            
+            showModal(details[type].title, details[type].content);
+        }
+
+        // HTML Example functionality
+        function showHTMLExample(type) {
+            const examples = {
+                'basic': `<!DOCTYPE html>
+<html>
+<head>
+    <title>Surat untuk Teman</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Halo Teman!</h1>
+    <p>Apa kabar? Semoga sehat selalu.</p>
+    <p>Saya ingin mengajakmu belajar bersama tentang HTML di sekolah.</p>
+    <p>Salam hangat,</p>
+    <p><b>Sahabatmu</b></p>
+</body>
+</html>`,
+                'styled': `<!DOCTYPE html>
+<html>
+<head>
+    <title>Surat untuk Teman</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #e0f7fa, #fce4ec);
+            color: #333;
+            margin: 40px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #00695c;
+            text-align: center;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        .penutup {
+            margin-top: 30px;
+            font-style: italic;
+            text-align: right;
+            color: #880e4f;
+        }
+    </style>
+</head>
+<body>
+    <h1>Halo Teman!</h1>
+    <p>Apa kabar? Semoga sehat selalu.</p>
+    <p>Saya ingin mengajakmu belajar bersama tentang <b>HTML</b> di sekolah.</p>
+    <p class="penutup">Salam hangat,<br><b>Sahabatmu</b></p>
+</body>
+</html>`
+            };
+
+            // Show the preview area
+            document.getElementById('html-preview').classList.remove('hidden');
+            
+            // Display the code
+            document.getElementById('html-code').textContent = examples[type];
+            
+            // Create and display the live preview
+            const iframe = document.getElementById('html-result');
+            const doc = iframe.contentDocument || iframe.contentWindow.document;
+            doc.open();
+            doc.write(examples[type]);
+            doc.close();
+            
+            // Scroll to preview
+            document.getElementById('html-preview').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function hideHTMLExample() {
+            document.getElementById('html-preview').classList.add('hidden');
+        }
+
+        // LAN Network Animation Functions
+        let isAnimating = false;
+        let pc1IP = '192.168.1.10';
+        let pc2IP = '192.168.1.11';
+
+        function updateStatus(message) {
+            document.getElementById('status-display').innerHTML = `<div class="text-sm font-bold text-gray-700">${message}</div>`;
+        }
+
+        function updateIP(pcNumber, newIP) {
+            if (pcNumber === 1) {
+                pc1IP = newIP;
+            } else {
+                pc2IP = newIP;
+            }
+        }
+
+        function animateDevice(deviceId, highlight = true) {
+            const device = document.getElementById(deviceId);
+            if (highlight) {
+                device.classList.add('animate-pulse');
+                device.style.transform = 'scale(1.1)';
+            } else {
+                device.classList.remove('animate-pulse');
+                device.style.transform = 'scale(1)';
+            }
+        }
+
+        function animatePacket(fromX, fromY, toX, toY, color, callback) {
+            const packet = document.createElement('div');
+            packet.className = 'absolute w-4 h-4 rounded-full z-10 transition-all duration-1000 ease-in-out';
+            packet.style.backgroundColor = color;
+            packet.style.left = fromX + 'px';
+            packet.style.top = fromY + 'px';
+            packet.style.boxShadow = `0 0 10px ${color}`;
+            
+            document.querySelector('.relative').appendChild(packet);
+            
+            // Animate to destination
+            setTimeout(() => {
+                packet.style.left = toX + 'px';
+                packet.style.top = toY + 'px';
+            }, 100);
+            
+            // Remove packet and call callback
+            setTimeout(() => {
+                packet.remove();
+                if (callback) callback();
+            }, 1100);
+        }
+
+        function sendData(type) {
+            if (isAnimating) return;
+            isAnimating = true;
+
+            // Reset all devices
+            animateDevice('pc1', false);
+            animateDevice('pc2', false);
+            animateDevice('switch', false);
+
+            switch(type) {
+                case 'pc1-to-pc2':
+                    updateStatus('📤 PC Andi mengirim data ke PC Budi...');
+                    
+                    // Highlight sender
+                    animateDevice('pc1', true);
+                    
+                    setTimeout(() => {
+                        // Send packet from PC1 to Switch
+                        animatePacket(140, 60, window.innerWidth/2 - 50, 80, '#FF6B6B', () => {
+                            // Highlight switch
+                            animateDevice('switch', true);
+                            updateStatus('🔄 Switch memproses dan meneruskan data...');
+                            
+                            setTimeout(() => {
+                                // Send packet from Switch to PC2
+                                animatePacket(window.innerWidth/2 - 50, 80, window.innerWidth - 200, 60, '#FF6B6B', () => {
+                                    // Highlight receiver
+                                    animateDevice('pc2', true);
+                                    updateStatus('✅ Data berhasil diterima PC Budi!');
+                                    
+                                    setTimeout(() => {
+                                        resetAnimation();
+                                    }, 2000);
+                                });
+                            }, 1000);
+                        });
+                    }, 500);
+                    break;
+
+                case 'pc2-to-pc1':
+                    updateStatus('📤 PC Budi mengirim data ke PC Andi...');
+                    
+                    // Highlight sender
+                    animateDevice('pc2', true);
+                    
+                    setTimeout(() => {
+                        // Send packet from PC2 to Switch
+                        animatePacket(window.innerWidth - 200, 60, window.innerWidth/2 - 50, 80, '#4ECDC4', () => {
+                            // Highlight switch
+                            animateDevice('switch', true);
+                            updateStatus('🔄 Switch memproses dan meneruskan data...');
+                            
+                            setTimeout(() => {
+                                // Send packet from Switch to PC1
+                                animatePacket(window.innerWidth/2 - 50, 80, 140, 60, '#4ECDC4', () => {
+                                    // Highlight receiver
+                                    animateDevice('pc1', true);
+                                    updateStatus('✅ Data berhasil diterima PC Andi!');
+                                    
+                                    setTimeout(() => {
+                                        resetAnimation();
+                                    }, 2000);
+                                });
+                            }, 1000);
+                        });
+                    }, 500);
+                    break;
+
+                case 'broadcast':
+                    updateStatus('📡 Switch mengirim broadcast ke semua perangkat...');
+                    
+                    // Highlight switch first
+                    animateDevice('switch', true);
+                    
+                    setTimeout(() => {
+                        // Send packets to both PCs simultaneously
+                        animatePacket(window.innerWidth/2 - 50, 80, 140, 60, '#9B59B6', () => {
+                            animateDevice('pc1', true);
+                        });
+                        
+                        animatePacket(window.innerWidth/2 - 50, 80, window.innerWidth - 200, 60, '#9B59B6', () => {
+                            animateDevice('pc2', true);
+                        });
+                        
+                        updateStatus('📡 Broadcast dikirim ke semua perangkat...');
+                        
+                        setTimeout(() => {
+                            updateStatus('✅ Semua perangkat menerima broadcast!');
+                            setTimeout(() => {
+                                resetAnimation();
+                            }, 2000);
+                        }, 1200);
+                    }, 500);
+                    break;
+            }
+        }
+
+        function resetAnimation() {
+            isAnimating = false;
+            
+            // Reset all device animations
+            animateDevice('pc1', false);
+            animateDevice('pc2', false);
+            animateDevice('switch', false);
+            
+            // Reset status
+            updateStatus('Status: Siap untuk simulasi');
+            
+            // Remove any remaining packets
+            const packets = document.querySelectorAll('.absolute.w-4.h-4');
+            packets.forEach(packet => packet.remove());
+        }
+
+        // Ping Command Functions
+        function pingCommand(type) {
+            if (isAnimating) return;
+            
+            const terminal = document.getElementById('ping-terminal');
+            const terminalContent = document.getElementById('terminal-content');
+            
+            // Show terminal
+            terminal.classList.remove('hidden');
+            
+            // Clear previous content
+            terminalContent.innerHTML = '';
+            
+            let sourcePC, targetPC, sourceIP, targetIP;
+            
+            if (type === 'pc1-to-pc2') {
+                sourcePC = 'PC Andi';
+                targetPC = 'PC Budi';
+                sourceIP = pc1IP;
+                targetIP = pc2IP;
+            } else {
+                sourcePC = 'PC Budi';
+                targetPC = 'PC Andi';
+                sourceIP = pc2IP;
+                targetIP = pc1IP;
+            }
+            
+            // Add command prompt header
+            addTerminalLine(`Microsoft Windows [Version 10.0.19045.3570]`);
+            addTerminalLine(`(c) Microsoft Corporation. All rights reserved.`);
+            addTerminalLine(``);
+            addTerminalLine(`C:\\Users\\${sourcePC.split(' ')[1]}> ping ${targetIP}`);
+            addTerminalLine(``);
+            addTerminalLine(`Pinging ${targetIP} with 32 bytes of data:`);
+            
+            // Simulate ping animation and responses
+            simulatePingAnimation(type, targetIP, sourcePC, targetPC);
+        }
+
+        function simulatePingAnimation(type, targetIP, sourcePC, targetPC) {
+            isAnimating = true;
+            
+            // Reset devices
+            animateDevice('pc1', false);
+            animateDevice('pc2', false);
+            animateDevice('switch', false);
+            
+            let pingCount = 0;
+            const maxPings = 4;
+            
+            function sendPingPacket() {
+                if (pingCount >= maxPings) {
+                    // Show ping statistics
+                    setTimeout(() => {
+                        addTerminalLine(``);
+                        addTerminalLine(`Ping statistics for ${targetIP}:`);
+                        addTerminalLine(`    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),`);
+                        addTerminalLine(`Approximate round trip times in milli-seconds:`);
+                        addTerminalLine(`    Minimum = 1ms, Maximum = 3ms, Average = 2ms`);
+                        addTerminalLine(``);
+                        addTerminalLine(`C:\\Users\\${sourcePC.split(' ')[1]}> _`);
+                        
+                        resetAnimation();
+                    }, 1000);
+                    return;
+                }
+                
+                pingCount++;
+                
+                // Highlight source PC
+                if (type === 'pc1-to-pc2') {
+                    animateDevice('pc1', true);
+                } else {
+                    animateDevice('pc2', true);
+                }
+                
+                updateStatus(`🏓 ${sourcePC} mengirim ping ke ${targetPC}...`);
+                
+                setTimeout(() => {
+                    // Send packet to switch
+                    const fromX = type === 'pc1-to-pc2' ? 140 : window.innerWidth - 200;
+                    const toSwitchX = window.innerWidth/2 - 50;
+                    
+                    animatePacket(fromX, 60, toSwitchX, 80, '#FFA500', () => {
+                        // Highlight switch
+                        animateDevice('switch', true);
+                        
+                        setTimeout(() => {
+                            // Send packet to target
+                            const toTargetX = type === 'pc1-to-pc2' ? window.innerWidth - 200 : 140;
+                            
+                            animatePacket(toSwitchX, 80, toTargetX, 60, '#FFA500', () => {
+                                // Highlight target PC
+                                if (type === 'pc1-to-pc2') {
+                                    animateDevice('pc2', true);
+                                } else {
+                                    animateDevice('pc1', true);
+                                }
+                                
+                                // Generate random response time
+                                const responseTime = Math.floor(Math.random() * 3) + 1;
+                                
+                                // Add ping response to terminal
+                                addTerminalLine(`Reply from ${targetIP}: bytes=32 time=${responseTime}ms TTL=64`);
+                                
+                                updateStatus(`✅ Ping berhasil! Response time: ${responseTime}ms`);
+                                
+                                // Reset device highlights
+                                setTimeout(() => {
+                                    animateDevice('pc1', false);
+                                    animateDevice('pc2', false);
+                                    animateDevice('switch', false);
+                                    
+                                    // Send next ping after delay
+                                    setTimeout(() => {
+                                        sendPingPacket();
+                                    }, 1000);
+                                }, 500);
+                            });
+                        }, 300);
+                    });
+                }, 500);
+            }
+            
+            // Start first ping
+            sendPingPacket();
+        }
+
+        function addTerminalLine(text) {
+            const terminalContent = document.getElementById('terminal-content');
+            const line = document.createElement('div');
+            line.textContent = text;
+            line.className = 'terminal-line';
+            terminalContent.appendChild(line);
+            
+            // Auto scroll to bottom
+            terminalContent.scrollTop = terminalContent.scrollHeight;
+        }
+
+        function closePingTerminal() {
+            document.getElementById('ping-terminal').classList.add('hidden');
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Add some interactive animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add fade-in animation to elements when they come into view
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all cards
+            document.querySelectorAll('.card-hover').forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'982b6539e737f8e8',t:'MTc1ODQ3NjkyNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
